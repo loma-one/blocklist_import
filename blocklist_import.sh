@@ -3,7 +3,7 @@
 ## original author: @gunchleoc@mastodon.scot
 ## maintainer: @feb@loma.ml
 
-FRIENDICA_HOME=/var/www/html/friend  # Pfad zu deiner Friendica-Installation
+FRIENDICA_HOME=/var/www/html/friendica      # Pfad zu deiner Friendica-Installation
 SCRIPT_HOME=/home/scripts                   # Ablageort des Skript
 
 test -f "$SCRIPT_HOME/owndenylist.conf" || touch "$SCRIPT_HOME/owndenylist.conf"

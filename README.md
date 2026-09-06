@@ -30,7 +30,7 @@ Dieses Skript:
 
 ## Installation &amp; Konfiguration
 
-1. **Skript speichern** (z. B. als `update_denylist.sh`).
+1. **Skript speichern** (z. B. als `blocklist_import.sh`).
 2. **Pfade anpassen**:
   ```bash
    FRIENDICA_HOME=/var/www/html/friendica  # Pfad zu deiner Friendica-Installation
@@ -81,7 +81,7 @@ Füge das Skript zu einem **Cron-Job** hinzu, um die Denylist regelmäßig zu ak
 
 ```bash
 # Beispiel: Tägliche Ausführung um 3 Uhr morgens
-0 3 * * * /pfad/zum/update_denylist.sh
+0 3 * * * /pfad/zum/blocklist_import.sh
 ```
 
 ---

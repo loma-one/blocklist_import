@@ -38,7 +38,7 @@ Dieses Skript:
   ```
 3. **Ausführbar machen**:
   ```bash
-   chmod +x update_denylist.sh
+   chmod +x blocklist_import.sh
   ```
 4. **Benutzerdefinierte Denylist erstellen** (optional):
   - Erstelle eine Datei `owndenylist.conf` im `SCRIPT_HOME`-Verzeichnis.
